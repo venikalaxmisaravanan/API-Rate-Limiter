@@ -1,0 +1,13 @@
+﻿
+ProcessId CommandLine                                                                
+--------- -----------                                                                
+     3596 "C:\Users\venik\AppData\Local\Programs\Python\Python311\python.exe" app.py 
+    19412 C:\Users\venik\AppData\Local\Programs\Python\Python311\python.exe app.py   
+    15172 "C:\Users\venik\AppData\Local\Programs\Python\Python311\python.exe" app.py 
+    22404 C:\Users\venik\AppData\Local\Programs\Python\Python311\python.exe app.py   
+
+
+
+----- AFTER KILL -----
+
+
